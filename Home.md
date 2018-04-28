@@ -11,3 +11,16 @@
 1. You will need to tell VSCode where the pipenv environment is stored (**optional**)
     1. Get the path to the virtual env `pipenv --venv`
     1. Put it in your workspace settings as `"python.pythonPath": "_path to env_"`
+
+## Using Heroku
+1. Install Gunicorn web server `pipenv install gunicorn`
+1. Install the heroku CLI toolkit
+    1. `sudo add-apt-repository "deb https://cli-assets.heroku.com/branches/stable/apt ./"`
+    1. `curl -L https://cli-assets.heroku.com/apt/release.key | sudo apt-key add -`
+    1. `sudo apt-get update`
+    1. `sudo apt-get install heroku`
+1. Log into heroku `heroku login`
+1. Create a heroku app for the project
+    1. In the project root `heroku create`
+    1. Add a Procfile with the content `web: gunicorn --chdir todo-list index:app`
+1. Deploy to heroku `git push heroku master`
