@@ -24,3 +24,7 @@
     1. In the project root `heroku create`
     1. Add a Procfile with the content `web: gunicorn --chdir todo-list index:app`
 1. Deploy to heroku `git push heroku master`
+
+## Installing MongoDB for Local Development
+
+[Official Instruction Here](https://docs.mongodb.com/v3.4/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition)
